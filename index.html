@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이베리아 한 달 단어장</title>
+<meta name="claude:search" content="포르투갈어와 스페인어 여행 단어·기본 표현을 스마트폰에서 외우는 플래시카드 앱. 항목별 카드를 넘기며 외움/못 외움을 표시하고, 목록에서 구분해 보며, 4지선다 테스트로 확인한다. 음성이 내장되어 있고 한 화면에 들어오는 작은 머리줄과 하단 탭 바로 된 모바일 학습 앱.">
+<meta name="theme-color" content="#1d4e9e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f141d);--ink:light-dark(#141821,#eef1f6);--mute:light-dark(#5d6573,#9aa3b2);--line:light-dark(#e3e6ec,#263041);--soft:light-dark(#f3f5f8,#18202c);--pt:#1d4e9e;--es:#b8122f;--a:var(--pt);--ok:light-dark(#0f7a4a,#2fb97a);--bad:light-dark(#c2410c,#e8673a);--gold:#f2b705}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body.es{--a:var(--es)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans KR",system-ui,sans-serif;display:flex;flex-direction:column;height:100dvh;overflow:hidden;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.scroll{overflow-x:auto;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{flex:none;background-color:var(--a);color:#fff;background-image:radial-gradient(circle at 50% 50%,transparent 36%,rgba(255,255,255,.15) 37% 41%,transparent 42%),radial-gradient(circle at 0 0,rgba(255,255,255,.13) 18%,transparent 19%),radial-gradient(circle at 100% 100%,rgba(255,255,255,.13) 18%,transparent 19%),radial-gradient(circle at 100% 0,rgba(255,255,255,.13) 18%,transparent 19%),radial-gradient(circle at 0 100%,rgba(255,255,255,.13) 18%,transparent 19%);background-size:40px 40px;transition:background-color .3s;padding-top:env(safe-area-inset-top)}
+.top .in{display:flex;align-items:center;gap:8px;max-width:560px;margin:0 auto;padding:6px 10px 6px 14px;min-height:50px}
+.ttl{flex:1;line-height:1.15}
+.ttl b{display:block;font-size:15px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ttl span{display:block;font-size:12px;opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang{display:flex;background:rgba(0,0,0,.25);border-radius:999px;padding:3px;flex:none}
+.lang button{min-height:36px;padding:0 13px;border-radius:999px;font:800 13px Archivo,sans-serif;color:#fff;opacity:.8}
+.lang button.on{background:#fff;color:var(--a);opacity:1}
+.gear{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.gear svg{width:22px;height:22px}
+.pb{height:4px;background:rgba(0,0,0,.2);display:flex}.pb i{display:block;height:100%}.pb .k{background:#fff}.pb .u{background:var(--gold)}
+</style>
+<header class="top">
+  <div class="in">
+    <div class="ttl"><b>이베리아 한 달 단어장</b><span id="pt">외움 0 / 0</span></div>
+    <div class="lang"><button id="lpt" data-a="lang" data-l="pt" aria-label="포르투갈어">PT</button><button id="les" data-a="lang" data-l="es" aria-label="스페인어">ES</button></div>
+    <button class="gear" data-a="set" aria-label="설정"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+  </div>
+  <div class="pb"><i class="k" id="bk"></i><i class="u" id="bu"></i></div>
+</header>
+
+<style>
+.ctl{flex:none;border-bottom:1px solid var(--line)}
+.ctl .in{display:flex;gap:8px;align-items:center;max-width:560px;margin:0 auto;padding:8px 10px}
+.kind{display:flex;flex:none;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.kind button{min-height:38px;padding:0 11px;font-size:14px;font-weight:700;color:var(--mute)}
+.kind button.on{background:var(--ink);color:var(--bg)}
+.chips{display:flex;gap:6px;flex:1}
+.chips button{flex:none;min-height:38px;padding:0 12px;border-radius:999px;background:var(--soft);font-size:14px;white-space:nowrap}
+.chips button.on{background:var(--a);color:#fff;font-weight:700}
+.chips em{font-style:normal;font-size:11.5px;opacity:.75;margin-left:4px}
+</style>
+<div class="ctl"><div class="in">
+  <div class="kind"><button id="kw" data-a="kind" data-k="w">단어</button><button id="kp" data-a="kind" data-k="p">표현</button></div>
+  <div class="chips scroll" id="chips"></div>
+</div></div>
+
+<style>
+main{flex:1;min-height:0;overflow:auto;width:100%;max-width:560px;margin:0 auto;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.tg{display:inline-flex;align-items:center;gap:5px;font-size:13px;min-height:36px;padding:0 10px;border-radius:9px;background:var(--soft);cursor:pointer}
+.tg input{width:17px;height:17px;accent-color:var(--a);margin:0}
+.cnt{font:600 13px Archivo,"Noto Sans KR",sans-serif;color:var(--mute)}
+.card{flex:1;min-height:150px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;width:100%;padding:34px 16px 16px;border-radius:20px;background:var(--soft);border:2px solid var(--line);position:relative;touch-action:pan-y;overflow:auto}
+.card.back{border-color:var(--a)}
+.st{position:absolute;top:10px;left:10px;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px}
+.k1{background:var(--ok);color:#fff}.k0{background:var(--bad);color:#fff}.kn{background:var(--line);color:var(--mute)}
+.big{font:800 clamp(26px,8.5vw,40px)/1.15 Archivo,"Noto Sans KR",sans-serif;overflow-wrap:anywhere}
+.big.ko{font-family:"Noto Sans KR",sans-serif;font-weight:900}
+.pr{margin-top:6px;font-size:16px;color:var(--a);font-weight:700}
+.mean{margin-top:10px;font-size:22px;font-weight:900;line-height:1.3}
+.en{margin-top:2px;color:var(--mute);font-size:14px}
+.hint{margin-top:12px;font-size:13px;color:var(--mute)}
+.tip{margin-top:10px;font-size:13.5px;line-height:1.45;background:var(--bg);border-radius:10px;padding:8px 10px;text-align:left;border-left:4px solid var(--gold)}
+.acts{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.acts button{min-height:52px;border-radius:14px;font-weight:900;font-size:16px;color:#fff}
+.b-no{background:var(--bad)}.b-yes{background:var(--ok)}
+.nav2{flex:none;display:grid;grid-template-columns:1fr auto 1fr;gap:8px}
+.nav2 button,.btn{min-height:46px;border-radius:12px;background:var(--soft);font-weight:700;padding:0 14px}
+.btn.pri{background:var(--a);color:#fff}
+.btn.sm{min-height:36px;font-size:13px;padding:0 10px}
+.say{color:var(--a);display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.say svg{width:20px;height:20px}
+.empty{text-align:center;padding:30px 10px;color:var(--mute);margin:auto}
+.empty b{display:block;color:var(--ink);font-size:19px;margin-bottom:6px}
+</style>
+<main id="view"></main>
+
+<style>
+.seg{display:flex;gap:5px}
+.seg button{flex:1;min-height:40px;border-radius:10px;background:var(--soft);font-size:13.5px;font-weight:600;line-height:1.2;padding:3px 4px}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.seg em{font-style:normal;display:block;font:700 11.5px Archivo,sans-serif;opacity:.7}
+ul.ls{list-style:none;margin:0;padding:0}
+.ls li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.ls .tx{flex:1;text-align:left;padding:0}
+.ls .tx b{display:block;font:700 17px/1.25 Archivo,"Noto Sans KR",sans-serif}
+.ls .tx span{display:block;font-size:13.5px;color:var(--mute)}
+.ls .tx .p{color:var(--a);font-weight:600}
+.pill{flex:none;min-width:72px;min-height:38px;border-radius:999px;font-size:13px;font-weight:700}
+.pill.kn{background:var(--soft);border:1px dashed var(--line)}
+.note{font-size:12.5px;color:var(--mute);margin:4px 0 0}
+h2{font-size:18px;margin:0;line-height:1.25}
+.lab{font-size:13px;font-weight:700;color:var(--mute);margin-top:4px}
+.q{flex:1;min-height:90px;background:var(--soft);border-radius:18px;padding:14px;text-align:center;display:flex;flex-direction:column;justify-content:center;overflow:auto}
+.opts{flex:none;display:grid;gap:7px}
+.opts button{min-height:50px;border-radius:13px;border:2px solid var(--line);background:var(--bg);text-align:left;padding:6px 14px;font-size:16px;font-weight:600;line-height:1.3}
+.opts button.ok{border-color:var(--ok);background:var(--ok);color:#fff}
+.opts button.bad{border-color:var(--bad);background:var(--bad);color:#fff}
+.opts button:disabled{cursor:default}
+.opts button.dim{opacity:.45}
+.fb{flex:none;font-size:13.5px;line-height:1.4;padding:7px 10px;border-radius:10px;background:var(--soft)}
+.score{font:800 56px/1 Archivo,sans-serif;color:var(--a);text-align:center;margin:6px 0 0}
+.qbar{flex:none;height:5px;border-radius:5px;background:var(--line);overflow:hidden}.qbar i{display:block;height:100%;background:var(--a)}
+</style>
+
+<style>
+nav.tab{flex:none;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav.tab .in{display:grid;grid-template-columns:repeat(3,1fr);max-width:560px;margin:0 auto}
+nav.tab button{min-height:54px;font-size:14px;font-weight:700;color:var(--mute);border-top:3px solid transparent}
+nav.tab button.on{color:var(--a);border-top-color:var(--a)}
+.toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;z-index:30}
+.toast.on{opacity:1}
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45);display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.sheet .box{background:var(--bg);width:100%;max-width:560px;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));max-height:85dvh;overflow:auto;display:flex;flex-direction:column;gap:10px}
+.sheet p{margin:0;font-size:14px;line-height:1.5}
+.sheet ol{margin:0;padding-left:20px;font-size:14px}
+</style>
+<nav class="tab"><div class="in">
+  <button data-a="view" data-v="card" id="vcard">카드 암기</button>
+  <button data-a="view" data-v="list" id="vlist">외움 확인</button>
+  <button data-a="view" data-v="test" id="vtest">테스트</button>
+</div></nav>
+
+<div class="sheet" id="sheet" data-a="close"><div class="box" id="sbox"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const W=[
+['basic','기본',`
+네|Yes|Sim|싱|Sí|시
+아니요|No|Não|나웅|No|노
+부탁합니다|Please|Por favor|푸르 파보르|Por favor|포르 파보르
+감사합니다|Thank you|Obrigado / Obrigada|오브리가두 / 오브리가다|Gracias|그라시아스|포르투갈어는 말하는 사람이 남자면 Obrigado, 여자면 Obrigada예요.
+실례합니다|Excuse me|Com licença|콩 리센사|Perdón / Disculpe|페르돈 / 디스쿨페
+미안합니다|Sorry|Desculpe|디시쿨프|Lo siento|로 시엔토
+괜찮아요·좋아요|OK|Está bem|이시타 벵|Vale|발레|스페인에서는 OK 대신 Vale(발레)를 정말 자주 들어요.
+어디|Where|Onde|온드|Dónde|돈데
+얼마|How much|Quanto|콴투|Cuánto|쿠안토
+언제|When|Quando|콴두|Cuándo|쿠안도
+여기|Here|Aqui|아키|Aquí|아키
+저기|There|Ali|알리|Allí|아이
+큰|Big|Grande|그란드|Grande|그란데
+작은|Small|Pequeno|프케누|Pequeño|페케뇨
+많이|A lot|Muito|문투|Mucho|무초
+조금|A little|Pouco|포쿠|Poco|포코
+~와 함께|With|Com|콩|Con|콘
+~없이|Without|Sem|셍|Sin|신`],
+['sign','표지판·안내문',`
+출구|Exit|Saída|사이다|Salida|살리다
+입구|Entrance|Entrada|엔트라다|Entrada|엔트라다
+열림·영업 중|Open|Aberto|아베르투|Abierto|아비에르토
+닫힘·휴무|Closed|Fechado|페샤두|Cerrado|세라도|일요일과 점심시간(대략 13~15시)에 문 닫은 가게가 많아요.
+미세요|Push|Empurre|엠푸흐|Empuje|엠푸헤
+당기세요|Pull|Puxe|푸셰|Tire|티레|PT Puxe는 영어 push처럼 보이지만 '당기세요'예요. 헷갈리기 쉬운 1순위!
+화장실|Toilet|Casa de banho / WC|카자 드 바뉴|Aseos / Servicios|아세오스 / 세르비시오스
+남자|Men|Homens|오멩시|Caballeros|카바예로스
+여자|Women|Senhoras|스뇨라시|Señoras|세뇨라스
+금지|Prohibited|Proibido|프루이비두|Prohibido|프로이비도
+흡연 금지|No smoking|Proibido fumar|프루이비두 푸마르|Prohibido fumar|프로이비도 푸마르
+위험|Danger|Perigo|프리구|Peligro|펠리그로
+비상구|Emergency exit|Saída de emergência|사이다 드 이메르젠시아|Salida de emergencia|살리다 데 에메르헨시아
+고장|Out of order|Avariado|아바리아두|Averiado / No funciona|아베리아도 / 노 푼시오나
+무료|Free|Grátis|그라티시|Gratis|그라티스
+매진|Sold out|Esgotado|이시고타두|Agotado|아고타도
+예약석|Reserved|Reservado|헤제르바두|Reservado|레세르바도
+할인·세일|Sale|Saldos / Promoção|살두시 / 프루무상|Rebajas / Oferta|레바하스 / 오페르타
+엘리베이터|Elevator|Elevador|일레바도르|Ascensor|아센소르
+매표소|Ticket office|Bilheteira|빌례테이라|Taquilla|타키야
+안내소|Information|Informações|인푸르마소인시|Información|인포르마시온
+운영 시간|Opening hours|Horário|오라리우|Horario|오라리오
+주의|Caution|Atenção / Cuidado|아텐상 / 쿠이다두|Atención / Cuidado|아텐시온 / 쿠이다도
+현금만 가능|Cash only|Só dinheiro|소 디녜이루|Solo efectivo|솔로 에펙티보`],
+['num','숫자·돈',`
+1|One|Um|웅|Uno|우노
+2|Two|Dois|도이시|Dos|도스
+3|Three|Três|트레시|Tres|트레스
+4|Four|Quatro|콰트루|Cuatro|쿠아트로
+5|Five|Cinco|싱쿠|Cinco|싱코
+6|Six|Seis|세이시|Seis|세이스
+7|Seven|Sete|세트|Siete|시에테
+8|Eight|Oito|오이투|Ocho|오초
+9|Nine|Nove|노브|Nueve|누에베
+10|Ten|Dez|데시|Diez|디에스
+20|Twenty|Vinte|빈트|Veinte|베인테
+50|Fifty|Cinquenta|싱쿠엔타|Cincuenta|신쿠엔타
+100|Hundred|Cem|셍|Cien|시엔
+1000|Thousand|Mil|밀|Mil|밀
+가격|Price|Preço|프레수|Precio|프레시오
+현금|Cash|Dinheiro|디녜이루|Efectivo|에펙티보
+카드|Card|Cartão|카르탕|Tarjeta|타르헤타
+영수증|Receipt|Fatura / Recibo|파투라 / 헤시부|Recibo / Tique|레시보 / 티케|포르투갈 계산대에서 "Contribuinte?"(세금번호 있어요?)라고 물으면 "Não, obrigado/a"라고 하면 돼요.
+거스름돈|Change|Troco|트로쿠|Cambio / Vuelta|캄비오 / 부엘타
+유로|Euro|Euro(s)|에우루|Euro(s)|에우로|가격은 12,50 €처럼 소수점 자리에 쉼표를 써요.`],
+['time','시간·요일',`
+오늘|Today|Hoje|오즈|Hoy|오이
+내일|Tomorrow|Amanhã|아마냥|Mañana|마냐나
+어제|Yesterday|Ontem|온텡|Ayer|아예르
+아침·오전|Morning|Manhã|마냥|Mañana|마냐나|스페인어 mañana는 '내일'과 '오전' 두 뜻이 있어요.
+오후|Afternoon|Tarde|타르드|Tarde|타르데
+밤|Night|Noite|노이트|Noche|노체
+월요일|Monday|Segunda-feira|스군다 페이라|Lunes|루네스|포르투갈에서는 요일을 2ª(월), 3ª(화)…처럼 숫자로 줄여 쓰기도 해요.
+화요일|Tuesday|Terça-feira|테르사 페이라|Martes|마르테스
+수요일|Wednesday|Quarta-feira|콰르타 페이라|Miércoles|미에르콜레스
+목요일|Thursday|Quinta-feira|킨타 페이라|Jueves|후에베스
+금요일|Friday|Sexta-feira|세이시타 페이라|Viernes|비에르네스
+토요일|Saturday|Sábado|사바두|Sábado|사바도
+일요일|Sunday|Domingo|두밍구|Domingo|도밍고
+매일|Every day|Todos os dias|토두즈 우즈 디아시|Todos los días|토도스 로스 디아스
+공휴일|Public holiday|Feriado|프리아두|Festivo|페스티보
+시·시간|Hour|Hora|오라|Hora|오라
+분|Minute|Minuto|미누투|Minuto|미누토`],
+['move','교통·길',`
+역|Station|Estação|이시타상|Estación|에스타시온
+기차|Train|Comboio|콩보이우|Tren|트렌
+버스|Bus|Autocarro|아우토카후|Autobús|아우토부스
+지하철|Metro|Metro|메트루|Metro|메트로
+트램|Tram|Elétrico|일레트리쿠|Tranvía|트란비아
+택시|Taxi|Táxi|탁시|Taxi|탁시
+공항|Airport|Aeroporto|아에루포르투|Aeropuerto|아에로푸에르토
+표|Ticket|Bilhete|빌례트|Billete|비예테
+편도|One way|Ida|이다|Ida|이다
+왕복|Return|Ida e volta|이다 이 볼타|Ida y vuelta|이다 이 부엘타
+출발|Departures|Partidas|파르티다시|Salidas|살리다스
+도착|Arrivals|Chegadas|셰가다시|Llegadas|예가다스
+승강장·선로|Platform|Linha / Cais|리냐 / 카이시|Vía / Andén|비아 / 안덴
+정류장|Stop|Paragem|파라젱|Parada|파라다
+지연|Delayed|Atrasado|아트라자두|Retrasado|레트라사도
+취소|Cancelled|Cancelado|캉슬라두|Cancelado|칸셀라도
+갈아타기|Transfer|Correspondência|코흐스폰덴시아|Transbordo|트란스보르도
+왼쪽|Left|Esquerda|이시케르다|Izquierda|이스키에르다
+오른쪽|Right|Direita|디레이타|Derecha|데레차
+직진|Straight ahead|Em frente|엥 프렌트|Todo recto|토도 렉토
+거리|Street|Rua|후아|Calle|카예
+광장|Square|Praça|프라사|Plaza|플라사`],
+['food','음식·메뉴',`
+메뉴판|Menu|Ementa|이멘타|Carta|카르타
+오늘의 메뉴|Dish of the day|Prato do dia|프라투 두 디아|Menú del día|메누 델 디아|점심 세트처럼 저렴하게 나오는 경우가 많아요.
+물|Water|Água|아구아|Agua|아구아
+탄산수|Sparkling water|Água com gás|아구아 콩 가시|Agua con gas|아구아 콘 가스
+맥주|Beer|Cerveja|세르베자|Cerveza|세르베사
+레드 와인|Red wine|Vinho tinto|비뉴 틴투|Vino tinto|비노 틴토
+화이트 와인|White wine|Vinho branco|비뉴 브랑쿠|Vino blanco|비노 블랑코
+커피(에스프레소)|Coffee|Café / Bica|카페 / 비카|Café solo|카페 솔로|그냥 '커피'를 시키면 진한 에스프레소가 나와요.
+우유|Milk|Leite|레이트|Leche|레체
+빵|Bread|Pão|파웅|Pan|판|포르투갈 식당에서 미리 놓인 빵·올리브(couvert)는 먹으면 요금이 붙어요.
+닭고기|Chicken|Frango|프랑구|Pollo|포요
+소고기|Beef|Vaca / Bife|바카 / 비프|Ternera|테르네라
+돼지고기|Pork|Porco|포르쿠|Cerdo|세르도
+생선|Fish|Peixe|페이시|Pescado|페스카도
+대구|Cod|Bacalhau|바칼랴우|Bacalao|바칼라오
+새우|Shrimp|Camarão|카마랑|Gambas|감바스
+문어|Octopus|Polvo|폴부|Pulpo|풀포
+오징어|Squid|Lulas|룰라시|Calamares|칼라마레스
+해산물|Seafood|Marisco|마리시쿠|Marisco|마리스코
+밥|Rice|Arroz|아호시|Arroz|아로스
+감자튀김|Fries|Batatas fritas|바타타시 프리타시|Patatas fritas|파타타스 프리타스
+샐러드|Salad|Salada|살라다|Ensalada|엔살라다
+수프|Soup|Sopa|소파|Sopa|소파
+계란|Egg|Ovo|오부|Huevo|우에보
+치즈|Cheese|Queijo|케이주|Queso|케소
+생햄|Cured ham|Presunto|프레준투|Jamón|하몬
+디저트|Dessert|Sobremesa|소브르메자|Postre|포스트레
+구운|Grilled|Grelhado|그렐랴두|A la plancha|알라 플란차
+튀긴|Fried|Frito|프리투|Frito|프리토
+매운|Spicy|Picante|피칸트|Picante|피칸테
+아침 식사|Breakfast|Pequeno-almoço|프케누 알모수|Desayuno|데사유노
+점심 식사|Lunch|Almoço|알모수|Comida / Almuerzo|코미다 / 알무에르소
+저녁 식사|Dinner|Jantar|잔타르|Cena|세나|스페인은 저녁을 보통 21시 이후에 먹어요.
+계산서|Bill|Conta|콘타|Cuenta|쿠엔타
+팁|Tip|Gorjeta|고르제타|Propina|프로피나
+채식|Vegetarian|Vegetariano|브즈타리아누|Vegetariano|베헤타리아노
+포장|Takeaway|Para levar|파라 레바르|Para llevar|파라 예바르`],
+['shop','쇼핑·장보기',`
+슈퍼마켓|Supermarket|Supermercado|수페르메르카두|Supermercado|수페르메르카도
+시장|Market|Mercado|메르카두|Mercado|메르카도
+빵집·제과점|Bakery|Padaria / Pastelaria|파다리아 / 파시틀라리아|Panadería|파나데리아
+약국|Pharmacy|Farmácia|파르마시아|Farmacia|파르마시아|초록색 십자가 간판을 찾으세요.
+계산대|Checkout|Caixa|카이샤|Caja|카하
+봉투|Bag|Saco|사쿠|Bolsa|볼사|봉투는 보통 돈을 받아요.
+비싼|Expensive|Caro|카루|Caro|카로
+싼|Cheap|Barato|바라투|Barato|바라토
+옷 사이즈|Size|Tamanho|타마뉴|Talla|타야
+탈의실|Fitting room|Provador|프루바도르|Probador|프로바도르
+환불|Refund|Reembolso|히엠볼수|Devolución|데볼루시온
+1킬로|Kilo|Quilo|킬루|Kilo|킬로
+절반|Half|Meio / Meia|메이우 / 메이아|Medio / Media|메디오 / 메디아
+유통기한|Best before|Consumir até|콘수미르 아테|Consumir antes de|콘수미르 안테스 데
+세제|Detergent|Detergente|드테르젠트|Detergente|데테르헨테`],
+['home','숙소·생활',`
+열쇠|Key|Chave|샤브|Llave|야베
+방|Room|Quarto|콰르투|Habitación|아비타시온
+침대|Bed|Cama|카마|Cama|카마
+수건|Towel|Toalha|투알랴|Toalla|토아야
+뜨거운 물|Hot water|Água quente (Q)|아구아 켄트|Agua caliente (C)|아구아 칼리엔테|스페인 수도꼭지의 C는 Caliente(뜨거움)예요. Cold가 아니에요!
+찬물|Cold water|Água fria (F)|아구아 프리아|Agua fría (F)|아구아 프리아
+세탁기|Washing machine|Máquina de lavar|마키나 드 라바르|Lavadora|라바도라
+빨래방|Laundromat|Lavandaria|라반다리아|Lavandería|라반데리아
+쓰레기|Trash|Lixo|리슈|Basura|바수라
+재활용|Recycling|Reciclagem|헤시클라젱|Reciclaje|레시클라헤
+에어컨|Air conditioning|Ar condicionado|아르 콘디시우나두|Aire acondicionado|아이레 아콘디시오나도
+난방|Heating|Aquecimento|아케시멘투|Calefacción|칼레팍시온
+비밀번호|Password|Palavra-passe|팔라브라 파스|Contraseña|콘트라세냐
+초인종|Doorbell|Campainha|캄파이냐|Timbre|팀브레
+1층(지상층)|Ground floor|Rés-do-chão (R/C)|헤즈 두 샤웅|Planta baja (PB)|플란타 바하|엘리베이터의 0, R/C, PB가 한국식 1층이에요. 그 위 1층은 한국의 2층.
+층|Floor|Andar / Piso|안다르 / 피주|Planta / Piso|플란타 / 피소`],
+['sos','긴급·건강',`
+도와주세요!|Help!|Socorro!|수코후|¡Socorro!|소코로|유럽 공통 긴급전화는 112예요.
+경찰|Police|Polícia|폴리시아|Policía|폴리시아
+병원|Hospital|Hospital|오시피탈|Hospital|오스피탈
+응급실|Emergency room|Urgências|우르젠시아시|Urgencias|우르헨시아스
+의사|Doctor|Médico|메디쿠|Médico|메디코
+약|Medicine|Medicamento|므디카멘투|Medicamento|메디카멘토
+아픈|Sick|Doente|두엔트|Enfermo|엔페르모
+알레르기|Allergy|Alergia|알레르지아|Alergia|알레르히아
+열|Fever|Febre|페브르|Fiebre|피에브레
+두통|Headache|Dor de cabeça|도르 드 카베사|Dolor de cabeza|돌로르 데 카베사
+도둑|Thief|Ladrão|라드랑|Ladrón|라드론
+소매치기|Pickpocket|Carteirista|카르테이리시타|Carterista|카르테리스타
+분실·잃어버린|Lost|Perdido|프르디두|Perdido|페르디도
+여권|Passport|Passaporte|파사포르트|Pasaporte|파사포르테
+대사관|Embassy|Embaixada|엠바이샤다|Embajada|엠바하다
+화재|Fire|Incêndio|인센디우|Incendio|인센디오`]
+];
+const P=[
+['hi','인사·기본',`
+안녕하세요 (오전)|Good morning|Bom dia|봉 디아|Buenos días|부에노스 디아스
+안녕하세요 (오후)|Good afternoon|Boa tarde|보아 타르드|Buenas tardes|부에나스 타르데스
+안녕하세요 (저녁·밤)|Good evening|Boa noite|보아 노이트|Buenas noches|부에나스 노체스
+안녕! (가볍게)|Hi|Olá|올라|Hola|올라
+안녕히 가세요|Goodbye|Adeus / Tchau|아데우시 / 차우|Adiós / Hasta luego|아디오스 / 아스타 루에고
+천만에요|You're welcome|De nada|드 나다|De nada|데 나다
+영어 하세요?|Do you speak English?|Fala inglês?|팔라 잉글레시?|¿Habla inglés?|아블라 잉글레스?
+이해 못 했어요|I don't understand|Não percebo|나웅 프르세부|No entiendo|노 엔티엔도
+천천히 말해 주세요|Slowly, please|Mais devagar, por favor|마이시 드바가르, 푸르 파보르|Más despacio, por favor|마스 데스파시오, 포르 파보르
+저는 한국 사람이에요|I'm Korean|Sou coreano / coreana|소 코리아누 / 코리아나|Soy coreano / coreana|소이 코레아노 / 코레아나`],
+['way','길 묻기',`
+~는 어디에 있어요?|Where is ...?|Onde fica ...?|온드 피카 ...?|¿Dónde está ...?|돈데 에스타 ...?
+화장실이 어디예요?|Where is the toilet?|Onde é a casa de banho?|온드 에 아 카자 드 바뉴?|¿Dónde está el baño?|돈데 에스타 엘 바뇨?
+멀어요?|Is it far?|É longe?|에 롱즈?|¿Está lejos?|에스타 레호스?
+가까워요 (들을 말)|It's near|É perto|에 페르투|Está cerca|에스타 세르카
+왼쪽으로 도세요 (들을 말)|Turn left|Vire à esquerda|비르 아 이시케르다|Gire a la izquierda|히레 알라 이스키에르다
+오른쪽으로 도세요 (들을 말)|Turn right|Vire à direita|비르 아 디레이타|Gire a la derecha|히레 알라 데레차
+쭉 가세요 (들을 말)|Go straight|Siga em frente|시가 엥 프렌트|Siga todo recto|시가 토도 렉토
+걸어서 갈 수 있어요?|Can I walk there?|Dá para ir a pé?|다 파라 이르 아 페?|¿Se puede ir andando?|세 푸에데 이르 안단도?
+이 버스 ~에 가요?|Does this bus go to ...?|Este autocarro vai para ...?|에시트 아우토카후 바이 파라 ...?|¿Este autobús va a ...?|에스테 아우토부스 바 아 ...?
+다음 정류장 (안내 방송)|Next stop|Próxima paragem|프로시마 파라젱|Próxima parada|프록시마 파라다`],
+['order','주문하기',`
+두 명이에요|Table for two|Mesa para dois|메자 파라 도이시|Mesa para dos|메사 파라 도스
+메뉴판 주세요|The menu, please|A ementa, por favor|아 이멘타, 푸르 파보르|La carta, por favor|라 카르타, 포르 파보르
+이걸로 주세요|This one, please|Quero isto, por favor|케루 이시투, 푸르 파보르|Quiero esto, por favor|키에로 에스토, 포르 파보르
+뭘 추천하세요?|What do you recommend?|O que recomenda?|우 크 흐코멘다?|¿Qué me recomienda?|케 메 레코미엔다?
+물 한 병 주세요|A bottle of water, please|Uma garrafa de água, por favor|우마 가하파 드 아구아|Una botella de agua, por favor|우나 보테야 데 아구아
+고기 빼 주세요|Without meat|Sem carne, por favor|셍 카르느, 푸르 파보르|Sin carne, por favor|신 카르네, 포르 파보르
+견과류 알레르기가 있어요|I'm allergic to nuts|Sou alérgico/a a frutos secos|소 알레르지쿠 아 프루투시 세쿠시|Soy alérgico/a a los frutos secos|소이 알레르히코 아 로스 프루토스 세코스
+포장해 주세요|To take away|Para levar, por favor|파라 레바르, 푸르 파보르|Para llevar, por favor|파라 예바르, 포르 파보르
+맛있어요|It's delicious|Está delicioso|이시타 들리시오주|Está muy rico|에스타 무이 리코
+계산서 주세요|The bill, please|A conta, por favor|아 콘타, 푸르 파보르|La cuenta, por favor|라 쿠엔타, 포르 파보르
+카드로 계산돼요?|Can I pay by card?|Posso pagar com cartão?|포수 파가르 콩 카르탕?|¿Puedo pagar con tarjeta?|푸에도 파가르 콘 타르헤타?`],
+['pay','쇼핑·계산',`
+얼마예요?|How much is it?|Quanto custa?|콴투 쿠시타?|¿Cuánto cuesta?|쿠안토 쿠에스타?
+그냥 둘러보는 중이에요|Just looking|Estou só a ver|이시토 소 아 베르|Solo estoy mirando|솔로 에스토이 미란도
+너무 비싸요|It's too expensive|É muito caro|에 문투 카루|Es muy caro|에스 무이 카로
+다른 사이즈 있어요?|Another size?|Tem outro tamanho?|텡 오트루 타마뉴?|¿Tiene otra talla?|티에네 오트라 타야?
+입어 봐도 돼요?|Can I try it on?|Posso experimentar?|포수 이시프리멘타르?|¿Puedo probármelo?|푸에도 프로바르멜로?
+봉투 필요하세요? (들을 말)|Do you need a bag?|Quer saco?|케르 사쿠?|¿Quiere bolsa?|키에레 볼사?
+더 필요한 거 있으세요? (들을 말)|Anything else?|Mais alguma coisa?|마이스 알구마 코이자?|¿Algo más?|알고 마스?
+현금이세요, 카드세요? (들을 말)|Cash or card?|Dinheiro ou cartão?|디녜이루 오 카르탕?|¿Efectivo o tarjeta?|에펙티보 오 타르헤타?`],
+['stay','교통·숙소',`
+~행 표 한 장 주세요|One ticket to ..., please|Um bilhete para ..., por favor|웅 빌례트 파라 ...|Un billete para ..., por favor|운 비예테 파라 ...
+몇 시에 출발해요?|What time does it leave?|A que horas parte?|아 크 오라시 파르트?|¿A qué hora sale?|아 케 오라 살레?
+이 주소로 가 주세요 (택시)|To this address, please|Para esta morada, por favor|파라 에시타 무라다, 푸르 파보르|A esta dirección, por favor|아 에스타 디렉시온, 포르 파보르
+여기서 세워 주세요|Stop here, please|Pare aqui, por favor|파르 아키, 푸르 파보르|Pare aquí, por favor|파레 아키, 포르 파보르
+체크인하고 싶어요|I'd like to check in|Queria fazer o check-in|크리아 파제르 우 체크인|Quería hacer el check-in|케리아 아세르 엘 체킨
+와이파이 비밀번호가 뭐예요?|What's the Wi-Fi password?|Qual é a palavra-passe do Wi-Fi?|쿠알 에 아 팔라브라 파스 두 와이파이?|¿Cuál es la contraseña del wifi?|쿠알 에스 라 콘트라세냐 델 위피?
+~가 작동을 안 해요|... doesn't work|... não funciona|... 나웅 풍시오나|... no funciona|... 노 푼시오나`],
+['help','긴급 상황',`
+도와주세요!|Help!|Socorro! / Ajuda!|수코후 / 아주다|¡Socorro! / ¡Ayuda!|소코로 / 아유다|유럽 공통 긴급전화 112 (경찰·구급·소방).
+경찰을 불러 주세요|Call the police|Chame a polícia!|샤므 아 폴리시아!|¡Llame a la policía!|야메 알라 폴리시아!
+지갑을 잃어버렸어요|I lost my wallet|Perdi a carteira|프르디 아 카르테이라|He perdido la cartera|에 페르디도 라 카르테라
+여권을 도난당했어요|My passport was stolen|Roubaram o meu passaporte|호바랑 우 메우 파사포르트|Me han robado el pasaporte|메 안 로바도 엘 파사포르테
+병원이 어디예요?|Where is the hospital?|Onde fica o hospital?|온드 피카 우 오시피탈?|¿Dónde está el hospital?|돈데 에스타 엘 오스피탈?
+몸이 안 좋아요|I feel sick|Sinto-me mal|신투므 말|Me encuentro mal|메 엔쿠엔트로 말`]
+];
+
+const build=a=>a.map(c=>({k:c[0],n:c[1],items:c[2].trim().split('\n').map((l,i)=>{const f=l.split('|').map(s=>s.trim());return{id:c[0]+'-'+i,ko:f[0],en:f[1],pt:f[2],ptp:f[3],es:f[4],esp:f[5],tip:f[6]||''}})}));
+const D={w:build(W),p:build(P)};
+const K='iberia-vocab-v1',K2='iberia-vocab-ui-v1';
+let S={pt:{},es:{}};
+try{const s=JSON.parse(localStorage.getItem(K));if(s){S.pt=s.pt||{};S.es=s.es||{}}}catch(e){}
+let U={lang:'pt',kind:'w',cat:-1,view:'card',idx:0,onlyNew:false,rev:false,lf:'all',voice:'file'};
+try{Object.assign(U,JSON.parse(localStorage.getItem(K2))||{})}catch(e){}
+let flip=false,Q=null,resetArm=null,setOpen=false,instEvt=null;
+let T={scope:'cat',target:'all',dir:'f2k',n:10};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S));localStorage.setItem(K2,JSON.stringify(U))}catch(e){}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cats=()=>D[U.kind];
+const all=()=>cats().flatMap(c=>c.items);
+const items=()=>U.cat<0?all():(cats()[U.cat]||cats()[0]).items;
+const st=it=>S[U.lang][it.id];
+const setSt=(it,v)=>{S[U.lang][it.id]=v;save()};
+const F=it=>it[U.lang],PR=it=>it[U.lang+'p'];
+const ALL=D.w.concat(D.p).flatMap(c=>c.items);
+const byId=id=>ALL.find(x=>x.id===id);
+const stTxt=v=>v===1?'외움':v===0?'못 외움':'처음';
+const stCls=v=>v===1?'k1':v===0?'k0':'kn';
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>';
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),2000)}
+
+/* ---- sound: bundled recordings first, phone voice optional ---- */
+const AU={},AUP={};
+const player=new Audio();player.preload='auto';
+function loadAudio(l){
+  if(AU[l])return Promise.resolve(AU[l]);
+  if(!AUP[l])AUP[l]=fetch('audio-'+l+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>AU[l]=j).catch(e=>{AUP[l]=null;throw e});
+  return AUP[l];
+}
+const clean=t=>t.split(' / ')[0].replace(/\(.*?\)/g,'').replace(/\/a\b/g,'').replace(/\.\.\.|…|~/g,' ').trim();
+let voices=[];
+const loadV=()=>{try{voices=speechSynthesis.getVoices()||[]}catch(e){}};
+if('speechSynthesis' in window){loadV();try{speechSynthesis.addEventListener('voiceschanged',loadV)}catch(e){}}
+function phoneVoice(){const L=U.lang==='pt'?'pt-PT':'es-ES',n=v=>v.lang.replace('_','-');loadV();return voices.find(v=>n(v)===L)||voices.find(v=>n(v).startsWith(U.lang))}
+function ttsSpeak(it){
+  try{
+    speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(clean(F(it)));
+    u.lang=U.lang==='pt'?'pt-PT':'es-ES';u.rate=.85;
+    const v=phoneVoice();if(v)u.voice=v;
+    u.onerror=()=>playFile(it);
+    speechSynthesis.speak(u);return true;
+  }catch(e){return false}
+}
+function playFile(it){
+  const l=U.lang,go=()=>{const src=AU[l]&&AU[l][it.id];if(!src){toast('이 항목은 녹음이 없어요');return}
+    try{player.pause();player.src=src;const p=player.play();if(p&&p.catch)p.catch(()=>toast('소리를 재생하지 못했어요. 무음 모드를 확인해 주세요'))}catch(e){toast('소리를 재생하지 못했어요')}};
+  if(AU[l])go();else loadAudio(l).then(go).catch(()=>{if(U.voice!=='phone'&&'speechSynthesis' in window&&phoneVoice())ttsSpeak(it);else toast('녹음 파일을 불러오지 못했어요')});
+}
+function speak(it){
+  if(!it)return;
+  if(U.voice==='phone'&&'speechSynthesis' in window){if(!ttsSpeak(it))playFile(it)}
+  else playFile(it);
+}
+
+/* ---- header ---- */
+function head(){
+  document.body.className=U.lang;
+  $('lpt').classList.toggle('on',U.lang==='pt');$('les').classList.toggle('on',U.lang==='es');
+  $('kw').classList.toggle('on',U.kind==='w');$('kp').classList.toggle('on',U.kind==='p');
+  const a=all(),k=a.filter(i=>st(i)===1).length,u=a.filter(i=>st(i)===0).length;
+  $('pt').textContent=`${U.lang==='pt'?'포르투갈어':'스페인어'} · 외움 ${k}/${a.length} · 못 외움 ${u}`;
+  $('bk').style.width=(k/a.length*100)+'%';$('bu').style.width=(u/a.length*100)+'%';
+  const ch=[{n:'전체',items:a,i:-1}].concat(cats().map((c,i)=>({n:c.n,items:c.items,i})));
+  $('chips').innerHTML=ch.map(c=>`<button data-a="cat" data-i="${c.i}" class="${c.i===U.cat?'on':''}">${esc(c.n)}<em>${c.items.filter(x=>st(x)===1).length}/${c.items.length}</em></button>`).join('');
+  for(const v of ['card','list','test'])$('v'+v).classList.toggle('on',U.view===v);
+  const meta=document.querySelector('meta[name=theme-color]');if(meta)meta.content=U.lang==='pt'?'#1d4e9e':'#b8122f';
+}
+
+/* ---- card view ---- */
+function deck(){return items().filter(i=>!U.onlyNew||st(i)!==1)}
+function vCard(){
+  const d=deck();
+  let h=`<div class="row"><label class="tg"><input type="checkbox" id="onlyNew" ${U.onlyNew?'checked':''}> 못 외운 것만</label><label class="tg"><input type="checkbox" id="rev" ${U.rev?'checked':''}> 한국어 먼저</label><span class="cnt">${d.length?U.idx%d.length+1:0} / ${d.length}</span></div>`;
+  if(!d.length)return h+`<div class="empty"><b>이 항목은 모두 외웠어요</b>'못 외운 것만'을 끄면 전체를 다시 볼 수 있어요.<br><br><button class="btn pri" data-a="go" data-v="test">테스트로 확인하기</button></div>`;
+  if(U.idx>=d.length)U.idx=0;if(U.idx<0)U.idx=d.length-1;
+  const it=d[U.idx],s=st(it);
+  const fr=`<div class="big">${esc(F(it))}</div>`;
+  const ko=`<div class="${U.rev&&!flip?'big ko':'mean'}">${esc(it.ko)}</div><div class="en">${esc(it.en)}</div>`;
+  const body=!flip?(U.rev?ko:fr)+`<div class="hint">눌러서 ${U.rev?'현지어':'뜻'} 보기 · 옆으로 밀어 넘기기</div>`
+    :fr+`<div class="pr">[${esc(PR(it))}]</div>`+ko+(it.tip?`<div class="tip">${esc(it.tip)}</div>`:'');
+  return h+`<button class="card ${flip?'back':''}" id="card" data-a="flip"><span class="st ${stCls(s)}">${stTxt(s)}</span>${body}</button>
+  <div class="acts"><button class="b-no" data-a="mark" data-v="0">아직 몰라요</button><button class="b-yes" data-a="mark" data-v="1">외웠어요</button></div>
+  <div class="nav2"><button data-a="prev">이전</button><button class="say" data-a="say">${SPK}듣기</button><button data-a="next">다음</button></div>`;
+}
+
+/* ---- list view ---- */
+function vList(){
+  const its=items(),c={all:its.length,k:0,u:0,n:0};
+  its.forEach(i=>{const s=st(i);s===1?c.k++:s===0?c.u++:c.n++});
+  const f=its.filter(i=>{const s=st(i);return U.lf==='all'||(U.lf==='k'&&s===1)||(U.lf==='u'&&s===0)||(U.lf==='n'&&s===undefined)});
+  const segs=[['all','전체'],['k','외움'],['u','못 외움'],['n','안 본 것']];
+  return `<div class="seg">${segs.map(s=>`<button data-a="lf" data-v="${s[0]}" class="${U.lf===s[0]?'on':''}">${s[1]}<em>${c[s[0]]}</em></button>`).join('')}</div>
+  ${f.length?`<ul class="ls">${f.map(i=>{const s=st(i);return`<li><button class="tx" data-a="sayi" data-id="${i.id}"><b>${esc(F(i))}</b><span class="p">[${esc(PR(i))}]</span><span>${esc(i.ko)} · ${esc(i.en)}</span></button><button class="pill ${stCls(s)}" data-a="tog" data-id="${i.id}">${stTxt(s)}</button></li>`}).join('')}</ul>`:`<div class="empty"><b>해당하는 항목이 없어요</b></div>`}
+  <p class="note">단어를 누르면 소리가 나고, 오른쪽 버튼으로 외움 ↔ 못 외움을 바꿔요.</p>
+  <div class="row"><button class="btn sm" data-a="reset">${resetArm===U.cat+U.kind+U.lang?'한 번 더 누르면 초기화':'이 항목 기록 초기화'}</button><button class="btn sm pri" data-a="go" data-v="test">테스트 하기</button></div>`;
+}
+
+/* ---- test view ---- */
+function poolFor(){
+  let p=T.scope==='cat'?items():all();
+  if(T.target==='k')p=p.filter(i=>st(i)===1);
+  if(T.target==='u')p=p.filter(i=>st(i)!==1);
+  return p;
+}
+function startQ(list){if(!list.length){toast('출제할 항목이 없어요');return}Q={list,i:0,right:0,wrong:[],picked:null,opts:null};mkOpts();render()}
+function mkOpts(){
+  const it=Q.list[Q.i],ans=T.dir==='f2k'?it.ko:F(it);
+  let src=(cats().find(c=>c.items.includes(it))||{items:[]}).items;if(src.length<6)src=all();
+  const seen=new Set([ans]),ds=[];
+  for(const x of shuf(src)){const v=T.dir==='f2k'?x.ko:F(x);if(!seen.has(v)){seen.add(v);ds.push(v)}if(ds.length===3)break}
+  Q.opts=shuf([ans,...ds]);Q.ans=ans;Q.picked=null;
+}
+function vTest(){
+  if(!Q){
+    const g=(key,arr)=>`<div class="seg">${arr.map(a=>`<button data-a="t" data-k="${key}" data-v="${a[0]}" class="${String(T[key])===String(a[0])?'on':''}">${a[1]}</button>`).join('')}</div>`;
+    return `<h2>외웠는지 확인하기</h2>
+    <div class="lab">범위</div>${g('scope',[['cat',U.cat<0?'전체':cats()[U.cat].n],['all',U.kind==='w'?'단어 전체':'표현 전체']])}
+    <div class="lab">대상</div>${g('target',[['all','모두'],['k','외운 것 점검'],['u','못 외운 것']])}
+    <div class="lab">문제 방향</div>${g('dir',[['f2k','현지어 → 뜻'],['k2f','뜻 → 현지어']])}
+    <div class="lab">문항 수</div>${g('n',[[10,'10'],[20,'20'],[0,'전부']])}
+    <button class="btn pri" style="min-height:52px;margin-top:6px" data-a="start">시작 (출제 가능 ${poolFor().length}개)</button>
+    <p class="note">맞히면 '외움', 틀리면 '못 외움'으로 자동 기록돼요.</p>`;
+  }
+  if(Q.i>=Q.list.length){
+    const t=Q.list.length;
+    return `<div class="score">${Q.right}/${t}</div><p style="text-align:center;margin:0;color:var(--mute)">정답률 ${Math.round(Q.right/t*100)}%</p>
+    ${Q.wrong.length?`<div class="lab">틀린 것 (못 외움으로 기록)</div><ul class="ls">${Q.wrong.map(i=>`<li><button class="tx" data-a="sayi" data-id="${i.id}"><b>${esc(F(i))}</b><span class="p">[${esc(PR(i))}]</span><span>${esc(i.ko)}</span></button></li>`).join('')}</ul>`:`<div class="empty"><b>모두 맞혔어요!</b></div>`}
+    <div class="acts">${Q.wrong.length?`<button class="b-no" data-a="retry">틀린 것 다시</button>`:''}<button class="b-yes" data-a="newq" style="${Q.wrong.length?'':'grid-column:1/-1'}">새 테스트</button></div>`;
+  }
+  const it=Q.list[Q.i],pk=Q.picked!==null,right=pk&&Q.opts[Q.picked]===Q.ans;
+  const prompt=T.dir==='f2k'?`<div class="big">${esc(F(it))}</div>${pk?`<div class="pr">[${esc(PR(it))}]</div>`:''}`:`<div class="big ko">${esc(it.ko)}</div><div class="en">${esc(it.en)}</div>${pk?`<div class="pr">${esc(F(it))} [${esc(PR(it))}]</div>`:''}`;
+  return `<div class="row"><span class="cnt">${Q.i+1} / ${Q.list.length} · 정답 ${Q.right}</span><button class="btn sm" data-a="quit">그만하기</button></div>
+  <div class="qbar"><i style="width:${(Q.i+(pk?1:0))/Q.list.length*100}%"></i></div>
+  <div class="q">${prompt}</div>
+  <div class="opts">${Q.opts.map((o,i)=>{let c='';if(pk){c=o===Q.ans?'ok':i===Q.picked?'bad':'dim'}return`<button data-a="pick" data-i="${i}" class="${c}" ${pk?'disabled':''}>${esc(o)}</button>`}).join('')}</div>
+  ${pk&&it.tip?`<div class="fb">${esc(it.tip)}</div>`:''}
+  <div class="nav2" style="grid-template-columns:auto 1fr"><button class="say" data-a="sayq" aria-label="소리 듣기">${SPK}듣기</button>${pk?`<button class="btn pri" data-a="nextq">${right?'정답! ':'오답 · '}${Q.i+1<Q.list.length?'다음 문제':'결과 보기'}</button>`:`<span class="cnt" style="align-self:center;text-align:center">답을 고르세요</span>`}</div>`;
+}
+
+/* ---- settings ---- */
+function vSet(){
+  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  const vs=[['file','내장 녹음','항상 소리 남'],['phone','폰 음성','더 자연스러움']];
+  return `<h2>설정</h2>
+  <div class="lab">소리</div>
+  <div class="seg">${vs.map(v=>`<button data-a="voice" data-v="${v[0]}" class="${U.voice===v[0]?'on':''}">${v[1]}<em>${v[2]}</em></button>`).join('')}</div>
+  <p class="note">'내장 녹음'은 앱에 넣은 음성이라 어느 브라우저에서나 소리가 나요(기계음). '폰 음성'은 갤럭시의 Google 음성을 써서 더 자연스럽지만 일부 브라우저에서는 안 나와요. 소리가 안 나면 폰 무음·미디어 볼륨도 확인해 주세요.</p>
+  <button class="btn" data-a="testvoice">${SPK} 소리 테스트</button>
+  <div class="lab">앱으로 설치</div>
+  ${standalone?`<p>지금 설치된 앱으로 실행 중이에요.</p>`:instEvt?`<button class="btn pri" data-a="install">홈 화면·앱 서랍에 설치</button>`:
+  `<p>앱 주소(https)에서 Chrome으로 열고 <b>⋮ 메뉴 → 홈 화면에 추가 → 설치</b>를 누르면 아이콘이 생겨요. 인터넷 없이도 실행돼요.</p>`}
+  <button class="btn" data-a="close">닫기</button>`;
+}
+
+function render(){
+  head();
+  $('view').innerHTML=U.view==='card'?vCard():U.view==='list'?vList():vTest();
+  $('sheet').classList.toggle('on',setOpen);
+  if(setOpen)$('sbox').innerHTML=vSet();
+  save();
+}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b)return;
+  if(b.id==='sheet'&&e.target!==b)return;
+  const a=b.dataset.a,d=deck();
+  if(a!=='reset')resetArm=null;
+  switch(a){
+    case 'lang':if(U.lang!==b.dataset.l){U.lang=b.dataset.l;Q=null;flip=false;loadAudio(U.lang).catch(()=>{})}break;
+    case 'kind':if(U.kind!==b.dataset.k){U.kind=b.dataset.k;U.cat=-1;U.idx=0;Q=null;flip=false}break;
+    case 'cat':U.cat=+b.dataset.i;U.idx=0;Q=null;flip=false;b.scrollIntoView({inline:'center',block:'nearest'});break;
+    case 'view':case 'go':U.view=b.dataset.v;break;
+    case 'flip':flip=!flip;if(flip)speak(d[U.idx]);break;
+    case 'mark':{const it=d[U.idx];if(!it)break;setSt(it,+b.dataset.v);flip=false;if(!(U.onlyNew&&+b.dataset.v===1))U.idx++;break}
+    case 'prev':U.idx--;flip=false;break;
+    case 'next':U.idx++;flip=false;break;
+    case 'say':speak(d[U.idx]);return;
+    case 'sayi':speak(byId(b.dataset.id));return;
+    case 'sayq':speak(Q.list[Q.i]);return;
+    case 'lf':U.lf=b.dataset.v;break;
+    case 'tog':{const it=byId(b.dataset.id);setSt(it,st(it)===1?0:1);break}
+    case 'reset':{const key=U.cat+U.kind+U.lang;if(resetArm===key){items().forEach(i=>delete S[U.lang][i.id]);resetArm=null;toast('기록을 초기화했어요')}else resetArm=key;break}
+    case 't':T[b.dataset.k]=b.dataset.k==='n'?+b.dataset.v:b.dataset.v;break;
+    case 'start':{const p=shuf(poolFor());startQ(T.n?p.slice(0,T.n):p);return}
+    case 'pick':{if(Q.picked!==null)return;Q.picked=+b.dataset.i;const it=Q.list[Q.i];
+      if(Q.opts[Q.picked]===Q.ans){Q.right++;setSt(it,1)}else{Q.wrong.push(it);setSt(it,0)}
+      speak(it);break}
+    case 'nextq':Q.i++;if(Q.i<Q.list.length)mkOpts();break;
+    case 'retry':startQ(shuf(Q.wrong));return;
+    case 'newq':case 'quit':Q=null;break;
+    case 'set':setOpen=true;break;
+    case 'close':setOpen=false;break;
+    case 'voice':U.voice=b.dataset.v;break;
+    case 'testvoice':speak(D.p[0].items[0]);return;
+    case 'install':if(instEvt){instEvt.prompt();instEvt.userChoice.finally(()=>{instEvt=null;render()})}return;
+  }
+  render();
+});
+document.addEventListener('change',e=>{
+  if(e.target.id==='onlyNew'){U.onlyNew=e.target.checked;U.idx=0;flip=false;render()}
+  if(e.target.id==='rev'){U.rev=e.target.checked;flip=false;render()}
+});
+let tx=null,ty=null;
+$('view').addEventListener('touchstart',e=>{if(e.target.closest('#card')){tx=e.touches[0].clientX;ty=e.touches[0].clientY}else tx=null},{passive:true});
+$('view').addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;tx=null;
+  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5){U.idx+=dx<0?1:-1;flip=false;render();e.preventDefault()}});
+document.addEventListener('keydown',e=>{if(U.view!=='card'||e.target.tagName==='INPUT')return;
+  if(e.key==='ArrowRight'){U.idx++;flip=false;render()}if(e.key==='ArrowLeft'){U.idx--;flip=false;render()}});
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEvt=e;if(setOpen)render()});
+try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+render();
+loadAudio(U.lang).catch(()=>{});
+}
+</script>
+</body>
+</html>
